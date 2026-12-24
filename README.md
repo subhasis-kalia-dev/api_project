@@ -14,7 +14,7 @@ This is the React page. The API is in [api_project_backend](https://github.com/s
 
 ## Run locally
 
-Needs Node.js. Start the [backend](https://github.com/subhasis-kalia-dev/api_project_backend) first.
+Needs Node.js 20.19+ or 22.12+. Start the [backend](https://github.com/subhasis-kalia-dev/api_project_backend) first.
 
 ```bash
 git clone https://github.com/subhasis-kalia-dev/api_project.git
@@ -23,7 +23,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open the address it prints, usually http://localhost:5173.
 
 ## Settings
 
