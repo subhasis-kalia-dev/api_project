@@ -35,7 +35,7 @@ function InputUrl(){
                    if (data.summary) {
                         setSummary(data.summary);
                  } else {
-                        setSummary('Could not get a summary.');
+                        setSummary(typeof data.detail === 'string' ? data.detail : 'Could not get a summary.');
     }
 
         }
